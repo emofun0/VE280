@@ -1,0 +1,3 @@
+C:/Users/86189/OneDrive/桌面/280/project4/cmake-build-debug/CMakeFiles/project4.dir
+C:/Users/86189/OneDrive/桌面/280/project4/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/86189/OneDrive/桌面/280/project4/cmake-build-debug/CMakeFiles/rebuild_cache.dir
